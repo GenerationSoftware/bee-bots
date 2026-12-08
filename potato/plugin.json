@@ -1,0 +1,13 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "potato",
+  "version": "1.0.0",
+  "description": "Potato is a coding partner that uses pstack to design changes, implement them, and verify the result. Start with skills/potato/SKILL.md.",
+  "homepage": "https://github.com/GenerationSoftware/bee-bots/tree/main/potato",
+  "repository": "https://github.com/GenerationSoftware/bee-bots",
+  "extensions": {
+    "sh.factorize.request": {
+      "icon": "./assets/potato.png"
+    }
+  }
+}
